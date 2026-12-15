@@ -13,6 +13,6 @@ cd ../..
 for snippet in $snippets
 	for page in $pages
 		echo $snippet $page
-		sed -i -e "/<%$snippet>/{\n s/<%$snippet>//g \n r src/snippets/$snippet }" $page
+		sed -i -e '/<%$snippet>/{ r src/snippets/$snippet' -e'd }' $page
 	end
 end
