@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer utilities;
+.bg-dots {
+    background-image: url("/dev/src/img/dot.svg");
+    background-size: 20px;
+    background-repeat: repeat;
+}
